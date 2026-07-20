@@ -46,7 +46,7 @@ class students(persons):
             return
         
         for i in data['students']:
-            if i['roll_no']==roll_no:
+            if i['Roll no']==roll_no:
                 print("Student already exists")
                 return
             
